@@ -1,0 +1,21 @@
+# Project: campus-scoped college football ticket marketplace
+
+## Stack
+- Next.js 14+ App Router, TypeScript (strict)
+- Tailwind for styling
+- Supabase: Postgres, Auth, Storage
+- Prisma ORM
+
+## Conventions
+- Server Components by default; Client Components only when interactivity requires it
+- Colocate route logic under app/; shared logic in lib/
+- Validate all user input with zod
+- No secrets in client code; use env vars
+
+## Product rules
+- v0.1 has NO payment processing — listings show a "contact seller" action only
+- A Listing belongs to a Game (fixed schedule) and a User (verified seller)
+
+## Do not
+- Do not add Stripe or any payments yet
+- Do not add features I haven't asked for; keep the slice small
