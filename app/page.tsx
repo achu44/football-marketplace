@@ -15,6 +15,13 @@ export default async function Home() {
         Campus-scoped college football ticket listings
       </p>
 
+      <Link
+        href="/games"
+        className="mt-6 rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-700"
+      >
+        View schedule
+      </Link>
+
       <div className="mt-8">
         {user ? (
           <div className="flex flex-col items-center gap-3 text-center">
